@@ -12,7 +12,7 @@ I also, however, had a healthy respect for how quickly increases in board size a
 
 ## Experiment 1
 
-I initially gave Astra and a team of four subagents six hours to attempt a solution using only my laptop and up to $60 in Brev credits. By the end of the run, it had proven that neither player could force mate within 16 moves, and completed endgame tables for up to six remaining pieces. I thought the progress was enough to justify a larger experiment.
+I initially gave Astra and a team of four subagents six hours to attempt a solution using only my laptop and up to $60 in Brev credits, accessed via its CLI (the same was later done with AWS). By the end of the run, it had proven that neither player could force mate within 16 moves, and completed endgame tables for up to six remaining pieces. I thought the progress was enough to justify a larger experiment.
 
 ## Experiment 2
 
