@@ -1,0 +1,9 @@
+PASS identical legal prefixes 513
+PASS a2a3 a5a4 checked 8 of 8
+PASS b2b3 b5b4 checked 14 of 14
+PASS c2c3 direct
+PASS d1c3 direct
+PASS d1e3 d5d4 checked 8 of 8
+PASS d2d3 a5a4 checked 9 of 9
+PASS e2e3 direct
+Complete first moves 7 of 7

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use these proofs or the verification software, please cite this repository and include the commit you used."
+type: software
+title: "Computational proofs for Petty, Baby, and Jacobs–Meirovitz chess"
+authors:
+  - family-names: Cunningham
+    given-names: Michael
+repository-code: "https://github.com/mcunningham1440/petty-chess-solution"

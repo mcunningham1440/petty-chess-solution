@@ -1,0 +1,16 @@
+# Run after extraction of data/zero from common/zero.tar in an empty workspace.
+set -euo pipefail
+ulimit -c 0
+p=phase7/safety
+out=seal-results/ending
+test ! -e "$out"
+mkdir -p "$out"
+export OMP_NUM_THREADS=${W:-44}
+manifest="$PWD/$p/first/tables.sha"
+(cd data/zero && sha256sum -c "$manifest" >/dev/null)
+for exe in closure clock;do
+ g++ -std=c++20 -O3 -march=native -fopenmp -Iassistant3/run2 -Isrc -Iassistant1/run2 "$p/$exe.cpp" -lzstd -o "$out/$exe"
+done
+/usr/bin/time -v "$out/closure" 4 data/zero "$out" 0 >"$out/counts" 2>"$out/resources"
+/usr/bin/time -v "$out/clock" data/zero "$out" >"$out/clock.log" 2>"$out/clock.resources"
+python3 -B "$p/compare.py"

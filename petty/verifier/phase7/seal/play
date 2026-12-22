@@ -1,0 +1,48 @@
+# Linux replay. A new results directory is required for a clean run.
+set -euo pipefail
+unset BOX DIRECT_MAP LIVE EXTRA POLICY ADVICE Q4 ROUTER
+t=$1
+[[ $t =~ ^[a-z0-9]+$ ]]
+p=phase7/seal/$t
+mkdir -p seal-results
+item=$2
+verify() {
+ local k=$1 f=reuse/$1 data
+ data=$(awk -v k="$k" '$3==k {print $1,$2}' "$p/payloads")
+ read -r expected size <<<"$data"
+ test "$(wc -c <"$f")" -eq "$size"
+ echo "$expected  $f"|sha256sum -c -
+}
+if [[ $item == build ]];then
+ verify common/zero.tar
+ test ! -e data/zero
+ tar xf reuse/common/zero.tar
+ test -d data/zero
+ bash phase4/wave/parallel.sh build
+ exit
+fi
+grep -qE "^$item " "$p/jobs"
+read -r name base ref hashes key < <(awk -v s="$item" '$1==s' "$p/jobs")
+[[ $name == "$item" && $name =~ ^[a-z0-9]+$ ]]
+test -s wave/parallel
+verify "$key"
+read -r raw _ < "$hashes"
+comp=$(tail -1 "$hashes"|awk '{print $1}')
+temp=$(mktemp -d)
+trap 'rm -f "$temp/branch.tape" "$temp/old.zst";rmdir "$temp"' EXIT
+file=reuse/$key
+if [[ $name == four ]];then
+ member=$(tar tf "$file"|grep -E '(^|/)black.tape.zst$')
+ tar xOf "$file" "$member" >"$temp/old.zst"
+ file="$temp/old.zst"
+fi
+echo "$comp  $file"|sha256sum -c -
+zstd -dcq "$file" >"$temp/branch.tape"
+echo "$raw  $temp/branch.tape"|sha256sum -c -
+out=seal-results/$name
+test ! -e "$out.ok"
+date
+bash phase4/wave/parallel.sh "$base" "$temp/branch.tape" "$ref" "$out" 2>"$out.resources"
+test -e "$out.pass"
+echo "$raw $comp $(sha256sum "$base"|cut -d' ' -f1) $(sha256sum "$ref"|cut -d' ' -f1) $(awk '$3=="common/zero.tar"{print $1}' "$p/payloads")" >"$out.ok"
+date

@@ -1,0 +1,20 @@
+# In a clean Linux working directory, after extracting the kit.
+set -euo pipefail
+p=phase7/seal/$1
+test ! -e seal-results
+python3 -B phase7/seal/check.py "$1" --records
+fetch(){
+ local f=reuse/$1
+ test ! -e "$f" || return 0
+ mkdir -p "$(dirname "$f")"
+ aws s3 cp "s3://$bucket/$1" "$f" --only-show-errors --region us-east-2
+}
+bucket=$2
+fetch common/zero.tar
+bash phase7/seal/play "$1" build
+bash phase7/safety/check
+while read -r name base ref hashes key <&3;do
+ fetch "$key"
+ bash phase7/seal/play "$1" "$name"
+done 3< "$p/jobs"
+python3 -B phase7/seal/check.py "$1" "${@:3}"

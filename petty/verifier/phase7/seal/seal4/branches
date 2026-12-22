@@ -1,0 +1,42 @@
+a2a3 a5a4 a1a2 qkbnr/1pppp/p4/P4/QPPPP/1KBNR phase7/whole/archway
+a2a3 a5a4 b1a2 qkbnr/1pppp/p4/P4/KPPPP/Q1BNR phase7/whole/flank
+a2a3 a5a4 b2b3 qkbnr/1pppp/p4/PP3/2PPP/QKBNR phase7/stitch
+a2a3 a5a4 c2c3 qkbnr/1pppp/p4/P1P2/1P1PP/QKBNR phase7/whole/finch
+a2a3 a5a4 d1c3 qkbnr/1pppp/p4/P1N2/1PPPP/QKB1R phase7/whole/flank
+a2a3 a5a4 d1e3 qkbnr/1pppp/p4/P3N/1PPPP/QKB1R phase7/whole/market
+a2a3 a5a4 d2d3 qkbnr/1pppp/p4/P2P1/1PP1P/QKBNR phase7/whole/landing
+a2a3 a5a4 e2e3 qkbnr/1pppp/p4/P3P/1PPP1/QKBNR phase6/whole/order
+b2b3 b5b4 a1b2 qkbnr/p1ppp/1p3/1P3/PQPPP/1KBNR phase7/stitch
+b2b3 b5b4 a1c3 qkbnr/p1ppp/1p3/1PQ2/P1PPP/1KBNR phase7/whole/tower
+b2b3 b5b4 a1d4 qkbnr/p1ppp/1p1Q1/1P3/P1PPP/1KBNR phase7/whole/tower
+b2b3 b5b4 a1e5 qkbnr/p1ppQ/1p3/1P3/P1PPP/1KBNR phase7/whole/tower
+b2b3 b5b4 a2a3 qkbnr/p1ppp/1p3/PP3/2PPP/QKBNR phase7/stitch
+b2b3 b5b4 b1b2 qkbnr/p1ppp/1p3/1P3/PKPPP/Q1BNR phase7/whole/tower
+b2b3 b5b4 c1a3 qkbnr/p1ppp/1p3/BP3/P1PPP/QK1NR phase7/whole/tower
+b2b3 b5b4 c1b2 qkbnr/p1ppp/1p3/1P3/PBPPP/QK1NR phase7/whole/bishop
+b2b3 b5b4 c2c3 qkbnr/p1ppp/1p3/1PP2/P2PP/QKBNR phase7/whole/tower
+b2b3 b5b4 d1b2 qkbnr/p1ppp/1p3/1P3/PNPPP/QKB1R phase6/whole/north
+b2b3 b5b4 d1c3 qkbnr/p1ppp/1p3/1PN2/P1PPP/QKB1R phase7/whole/tower
+b2b3 b5b4 d1e3 qkbnr/p1ppp/1p3/1P2N/P1PPP/QKB1R phase7/whole/tower
+b2b3 b5b4 d2d3 qkbnr/p1ppp/1p3/1P1P1/P1P1P/QKBNR phase7/stitch
+b2b3 b5b4 e2e3 qkbnr/p1ppp/1p3/1P2P/P1PP1/QKBNR phase7/whole/tower
+c2c3 direct phase6/whole/center
+d1c3 direct phase6/whole/west
+d1e3 d5d4 a2a3 qkbnr/ppp1p/3p1/P3N/1PPPP/QKB1R phase7/whole/lattice
+d1e3 d5d4 b2b3 qkbnr/ppp1p/3p1/1P2N/P1PPP/QKB1R phase7/whole/shelter
+d1e3 d5d4 c2c3 qkbnr/ppp1p/3p1/2P1N/PP1PP/QKB1R phase7/whole/shelter
+d1e3 d5d4 d2d3 qkbnr/ppp1p/3p1/3PN/PPP1P/QKB1R phase7/whole/lantern
+d1e3 d5d4 e1d1 qkbnr/ppp1p/3p1/4N/PPPPP/QKBR1 phase7/whole/shelter
+d1e3 d5d4 e3c4 qkbnr/ppp1p/2Np1/5/PPPPP/QKB1R phase7/whole/shelter
+d1e3 d5d4 e3d1 qkbnr/ppp1p/3p1/5/PPPPP/QKBNR phase7/whole/return
+d1e3 d5d4 e3d5 qkbnr/pppNp/3p1/5/PPPPP/QKB1R phase6/whole/capture
+d2d3 a5a4 a2a3 qkbnr/1pppp/p4/P2P1/1PP1P/QKBNR phase7/whole/landing
+d2d3 a5a4 b2b3 qkbnr/1pppp/p4/1P1P1/P1P1P/QKBNR phase7/whole/cascade
+d2d3 a5a4 c1d2 qkbnr/1pppp/p4/3P1/PPPBP/QK1NR phase7/whole/cascade
+d2d3 a5a4 c1e3 qkbnr/1pppp/p4/3PB/PPP1P/QK1NR phase7/whole/diagonal
+d2d3 a5a4 c2c3 qkbnr/1pppp/p4/2PP1/PP2P/QKBNR phase7/whole/hyssop
+d2d3 a5a4 d1c3 qkbnr/1pppp/p4/2NP1/PPP1P/QKB1R phase7/whole/cascade
+d2d3 a5a4 d1e3 qkbnr/1pppp/p4/3PN/PPP1P/QKB1R phase7/whole/swallow
+d2d3 a5a4 d3d4 qkbnr/1pppp/p2P1/5/PPP1P/QKBNR phase7/whole/waterfallroad
+d2d3 a5a4 e2e3 qkbnr/1pppp/p4/3PP/PPP2/QKBNR phase7/whole/cascade
+e2e3 direct phase6/whole/east

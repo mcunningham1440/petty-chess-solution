@@ -1,0 +1,27 @@
+wave 5 new queue 18032 CPU 0.999329
+wave 10 new queue 2254588 CPU 2.86864
+wave 15 new queue 22041335 CPU 35.8828
+wave 20 new queue 38361636 CPU 163.255
+wave 25 new queue 19936323 CPU 294.909
+wave 30 new queue 7637758 CPU 353.177
+wave 35 new queue 2881749 CPU 374.884
+wave 40 new queue 1095852 CPU 383.007
+wave 45 new queue 461919 CPU 386.309
+wave 50 new queue 260119 CPU 387.896
+wave 55 new queue 319442 CPU 389.096
+wave 60 new queue 306912 CPU 390.397
+wave 65 new queue 176054 CPU 391.469
+wave 70 new queue 102967 CPU 392.135
+wave 75 new queue 159144 CPU 392.781
+wave 80 new queue 170159 CPU 393.628
+wave 85 new queue 52811 CPU 394.251
+wave 90 new queue 18119 CPU 394.538
+wave 95 new queue 6627 CPU 394.713
+wave 100 new queue 2520 CPU 394.842
+wave 105 new queue 682 CPU 394.987
+wave 110 new queue 116 CPU 395.126
+wave 115 new queue 3 CPU 395.288
+wave 117 new queue 0 CPU 395.347
+out of line 22477281
+TABLES classes 334 favorable 54667812 drawn 16059743
+PASS roots 1 distinct 281750823 choices 276607006 replies 520298653 table 70727555 terminal 5143817 no_reply 65463203 duplicate 200831788 CPU 422.231

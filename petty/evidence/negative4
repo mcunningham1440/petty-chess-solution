@@ -1,0 +1,10 @@
+PASS unmodified assembly and recorded results
+REJECT missing reply
+REJECT duplicate instead of reply
+REJECT wrong defense
+REJECT wrong head
+REJECT truncated White result receipt
+REJECT wrong Black distinct count
+REJECT wrong table census
+REJECT changed clock case
+PASS rejected 8 mutations
